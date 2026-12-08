@@ -1,170 +1,192 @@
 <!DOCTYPE html>
 <html lang="da">
-
-<head> 
-<!-- Responsive design for mobile devices -->
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pulse Athletics - PULSE Core</title>
-
-<!-- Link to stylesheet -->
-  <link rel="stylesheet" href="stylesheet.css" />
-
-<!-- Added fonts -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap"
-    rel="stylesheet"
-  />
-  <link
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    rel="stylesheet"
-  />
-  <link
-    rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" 
-    rel="stylesheet">
-  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Core</title>
+    <link rel="stylesheet" href="stylesheet.css">
 </head>
 
 <body>
-<!-- Page header with navigation -->
-  <header>
-    <nav>
-<!-- Left pill navigation -->
-      <a href="#" class="nav-pill nav-left">Produkter</a>
-      <a href="#" class="nav-pill nav-left">PULSE APP</a>
 
-<!-- Center navigation logo -->
-      <a href="#" class="nav-pill nav-center">
-        <img src="images/Artboard1.svg" alt="Pulse Athletics Logo" class="nav-logo" />
-      </a>
+<main class="page">
 
-<!-- Right pill navigation -->
-      <a href="#" class="nav-pill nav-right">FAQ</a>
-      <a href="#" class="nav-pill nav-right">
-        <i class="fa fa-shopping-cart"></i>
-      </a>
-    </nav>
-  </header>
+    <!-- TOP OG HERO -->
+    <section class="hero">
 
+        <header class="navbar">
+            <div class="logo">
+                PULSE
+                <small>CORE</small>
+            </div>
 
-  <main>
-    
-<!-- .panel-container class to make vertical line underneath-->
-  <div class="panel-container"> 
+            <nav>
+                <a href="OnClick.html" class="button">PRODUKTER</a>
+                <a href="#app">PULSE APP</a>
+                <a href="#om">OM OS</a>
+            </nav>
+        </header>
 
-  <!-- Section 1 (panel) -->
-  <section class="panel">
-<!-- Left side: product images -->
-      <figure class="image-section">
-        <img src="images/pulse-ur.png" alt="PULSE Core Watch" class="watch" />
-        <img src="images/watchbacktext.png" alt="PULSE Core Watch" class="watch" />
-<!--    <img src="images/pulseapp.png" alt="PULSE App Phone" class="phone" /> --> 
-      </figure>
+        <div class="hero-content">
+            <h1>
+                Din<br>
+                professionelle<br>
+                og smarte<br>
+                træningsmakker
+            </h1>
 
-<!-- Right side: headline, description, features, and CTAs -->
-        <article class="content-section">
+            <a href="OnClick.html" class="button">KØB NU</a>
+        </div>
 
-  <!-- Breadcrumbs -->
-  <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <ul>
-      <li><a href="#">Pulse Watches</a></li>
-      <li><a href="#">Pulse Core Watches</a></li>
-      <li>Pulse Core</li>
-    </ul>
-  </nav>
+        <img class="hero-watch"
+             src="images/ur normal.png"
+             alt="Pulse Core smartwatch">
 
-  <!-- Product name and brief -->
-  <h1>PULSE Core</h1>
-    <p class="part-number">Premium Fitnesswatch</p>
-  
-  <!-- Pricing info -->
-  <div class="pricing">
-    <span class="current-price">1.299 kr.</span>
-  </div>
-  
-  <!-- Product key functions -->
-  <ul class="key-functions">
-    <li>Kontinuerlig pulsmåling i realtid</li>
-    <li>Automatisk registrering af aktiviteter (løb, cykling, styrketræning)</li>
-    <li>Søvnkvalitet og restitutionsmålinger</li>
-    <li>Slankt design i flere farver</li>
-    <li>Bluetooth 5.3 og app-synkronisering</li>
-    <li>5 ATM vandtæthed</li>
-  </ul>
-
-  <!-- Call to action button -->
-    <button class="btn-buynow">Køb Nu</button>
-    <button class="btn-specs">Specifikationer</button>
-
-  <!-- Motivational quote -->
-  <p class="citation">
-    <em>"Designet til dig, der vil have mere end bare data — et fitnessarmbånd, der hjælper dig med at nå dine mål og følge din udvikling hver dag."</em>
-  </p>
-      </article>
     </section>
 
-  <!-- Vertical line separating sections -->
-  <div class="scroll-connector" aria-hidden="true">
-    </div>
-  </div>
 
-  <!-- Section 2 (testimonials) -->
-<section class="testimonials-section">
-  <h2 class="testimonial-headline">
-    FROM YOUR MORNING RIDE TO YOUR.<br>
-    NIGHTLY RECOVERY.<br>
-    PULSE FOLLOWS YOU.<br>
-    AUTOMATICALLY.
-  </h2>
+    <!-- TRÆNING OG HVERDAG -->
+    <section class="training" id="produkter">
 
-<!-- Dots above second section -->
-<div class="pagination-dots top-dots">
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-</div>
+        <span class="section-label">PRODUKTER</span>
 
-  <div class="testimonial-background">
-  <blockquote class="testimonial-block right-top">
-    <p>★★★★★<br>'Precise data and easy app. I use Pulse Core for running and strength training. It's great to follow pulse, training, and recovery all in one place without unnecessary features.'</p>
-  </blockquote>
-  <blockquote class="testimonial-block left-top">
-    <p>★★★★★<br>'Focus on recovery. The best part of Pulse Core is not just how much I've trained, but how well I've recovered. It helps me plan my next workout.'</p>
-  </blockquote>
-  <blockquote class="testimonial-block left-middle">
-    <p>★★★★★<br>'Perfect for running. Pulse, pace, distance, and calories are at hand. I rarely even need to take out my phone while running.'</p>
-  </blockquote>
-  <blockquote class="testimonial-block left-bottom">
-    <p>★★★★★<br>'Discreet design and great features. I wanted a fitness band that could also be used for work and study. Pulse Core looks sleek and feels like a serious training tool.'</p>
-  </blockquote>
-</div>
-</section>
+        <h2>Til træning og hverdag</h2>
 
-<!-- Dots below second section 
-<div class="pagination-dots bottom-dots">
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-</div>
--->
+        <div class="training-layout">
+
+            <div class="benefits">
+                <p><span>✓</span> Præcise målinger</p>
+                <p><span>✓</span> Vand og svedafvisende</p>
+                <p><span>✓</span> 10 dages batteritid</p>
+            </div>
+
+            <div class="training-description">
+                <p>
+                    Pulse core kombinerer både flot
+                    design og smart ny teknologi.
+                    Uret er din nye træningsmakker,
+                    der følger dig 24/7
+                </p>
+
+                <a href="OnClick.html" class="button">LÆG I KURV</a>
+            </div>
+
+            <img src="images/4 ure .png"
+                 class="small-watches"
+                 alt="Pulse Core ure">
+
+        </div>
+
+    </section>
+
+
+    <!-- APP SEKTION -->
+    <section class="app-section" id="app">
+
+        <span class="section-label">PULSE APP</span>
+
+        <img src="images/App mobil1.png"
+             class="phones"
+             alt="Pulse Core app på mobiltelefoner">
+
+        <div class="app-description">
+            <h3>Få overblikket over din træning med en APP</h3>
+
+            <p>
+                Appen hjælper dig med at få et
+                endnu bedre overblik over din træning.
+                Track dine fremskridt og gør din
+                motivation for hvert skridt
+            </p>
+        </div>
+
+        <div class="app-benefits">
+            <p><span>✓</span> Detaljeret statistik</p>
+            <p><span>✓</span> Automatisk mål</p>
+            <p><span>✓</span> Live synkronisering</p>
+
+            <a href="#" class="button">APP STORE</a>
+        </div>
+
+    </section>
+
+
+    <!-- ANMELDELSER -->
+    <section class="reviews" id="om">
+
+        <h2>Andre elsker pulse core</h2>
+
+        <div class="review-list">
+
+            <article class="review">
+                <img src="images/kunde 1.png" alt="Kundeprofil">
+
+                <div>
+                    <h3>Michael, 28 år
+                        <span>★★★★★</span>
+                    </h3>
+                    <p>
+                        "Mit ur har gjort det lettere at følge
+                        mine fremskridt og se, hvordan jeg
+                        har det."
+                    </p>
+                </div>
+            </article>
+
+            <article class="review">
+                <img src="images/kunde 2.png" alt="Kundeprofil">
+
+                <div>
+                    <h3>Sofie, 24 år
+                        <span>★★★★★</span>
+                    </h3>
+                    <p>
+                        "Perfekt til hverdag og træning.
+                        Jeg kan klart anbefale det."
+                    </p>
+                </div>
+            </article>
+
+            <article class="review">
+                <img src="images/kunde 3.png" alt="Kundeprofil">
+
+                <div>
+                    <h3>Frederik, 31 år
+                        <span>★★★★★</span>
+                    </h3>
+                    <p>
+                        "Et lækkert ur med både stil og
+                        mange dejlige funktioner."
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="customer-badge">
+            +200
+            <small>tilfredse kunder</small>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-top">
+            <h2>KLAR TIL AT STARTE I DAG?</h2>
+                <a href="OnClick.html" class="button">KØB PULSE CORE</a>
+                
+        </div>
+
+        <div class="footer-bottom">
+            <p>Pulse Core · Kontakt · Privatlivspolitik</p>
+            <p>© 2026 Pulse Core</p>
+        </div>
+
+    </footer>
 
 </main>
-
-<footer>
-  <p>&copy; 2026 Pulse Athletics. Alle rettigheder forbeholdes.</p>
-  <p>Kontakt os: <a href="mailto:info@pulseathletics.dk">info@pulseathletics.dk</a> | +45 1234 5678</p>
-  <nav>
-    <a href="#">Produkter</a> | <a href="#">FAQ</a> | <a href="#">Om Os</a>
-  </nav>
-  <p>
-    Følg os: 
-    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a> 
-    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-  </p>
-  <p><a href="#">Privatlivspolitik</a> | <a href="#">Vilkår og Betingelser</a></p>
-</footer>
-
 </body>
 </html>

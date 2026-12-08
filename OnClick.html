@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Core</title>
+
+    <link rel="stylesheet" href="OnClick.css">
+
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            PULSE
+            <span>CORE</span>
+        </div>
+
+        <div class="menu">
+            <button>Produkter</button>
+            <button>Pulse App</button>
+            <button>Om os</button>
+        </div>
+
+        <div class="cart">🛒</div>
+    </nav>
+
+    <section class="product">
+
+        <div class="watch">
+            <img src="images/ur normal.png" alt="Pulse Core ur">
+        </div>
+
+        <div class="options">
+
+            <div class="option" onclick="chooseWatch('Normal', 899)">
+                <div class="circle green"></div>
+                <span>Normal</span>
+                <span>899,-</span>
+            </div>
+
+            <div class="option" onclick="chooseWatch('Pro', 1299)">
+                <div class="circle black"></div>
+                <span>Pro</span>
+                <span>1299,-</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="buy">
+        <button onclick="addToCart()">Læg i kurv</button>
+    </div>
+
+    <script>
+        let selectedWatch = "Normal";
+        let price = 899;
+
+        function chooseWatch(model, amount) {
+            selectedWatch = model;
+            price = amount;
+        }
+
+        function addToCart() {
+            alert("Du har valgt " + selectedWatch +
+                  " til " + price + " kr.");
+        }
+    </script>
+
+</body>
+</html>
